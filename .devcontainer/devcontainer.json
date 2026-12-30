@@ -1,0 +1,5 @@
+{
+  "name": "Delta Docs RAG",
+  "image": "mcr.microsoft.com/devcontainers/python:3.13",
+  "postCreateCommand": "pip install -r requirements-dev.txt"
+}
